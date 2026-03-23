@@ -1,0 +1,21 @@
+.navbar{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    color: white;
+    z-index: 30;
+}
+.nav-left, .nav-right{
+    display: flex;
+    gap: 20px;
+}
+.navbar a{
+    cursor: pointer;
+    font-size: 14px;
+
+}

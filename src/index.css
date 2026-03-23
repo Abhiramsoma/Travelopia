@@ -1,0 +1,30 @@
+@media (max-width: 768px) {
+
+  /* Navbar */
+  .nav-left,
+  .nav-right {
+    display: none;
+  }
+
+  /* Hero */
+  .overlay h1 {
+    font-size: 32px;
+  }
+
+  /* Explore */
+  .cards {
+    flex-direction: column;
+  }
+
+  /* Journal */
+  .journal-cards {
+    flex-direction: column;
+  }
+
+  /* Footer */
+  .footer {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

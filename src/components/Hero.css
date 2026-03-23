@@ -1,0 +1,39 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+.hero {
+    height: 100vh; /* FULL SCREEN HEIGHT */
+    width: 100%;
+  
+    background-image: url('https://images.unsplash.com/photo-1477468572316-36979010099d?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;      /* KEY LINE */
+    background-position: center; /* CENTER IMAGE */
+    background-repeat: no-repeat;
+  
+    position: relative;
+    
+  }
+.overlay{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+.overlay h1{
+    font-size: 58px;
+    margin-bottom: 20px;
+}
+.play-btn{
+    padding: 15px;
+    border-radius: 50%;
+    border: 2px solid white;
+    background: transparent;
+    color:white;
+    cursor: pointer;
+}

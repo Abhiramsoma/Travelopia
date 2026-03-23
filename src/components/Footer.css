@@ -1,0 +1,20 @@
+.footer {
+    background: black;
+    color: #aaa;
+  
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  
+    padding: 20px 40px;
+    border-top: 1px solid #222;
+  }
+  
+  .socials {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .footer span {
+    cursor: pointer;
+  }
